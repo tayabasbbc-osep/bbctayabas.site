@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayabas Bible Baptist Church</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+ <header class="main-header">
+  <div class="container nav">
+
+    <!-- LEFT SIDE -->
+    <div class="brand">
+      <img src="images/white.png" alt="Church Logo">
+      <div class="brand-text">
+        <h1>Bible Baptist Church of Tayabas</h1>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE MENU -->
+    <nav>
+      <ul class="menu" id="navMenu">
+
+        <li><a href="index.html">WORSHIP WITH US</a></li>
+
+        <li class="dropdown">
+          <a href="#">ABOUT ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Pastor.html">Pastor</a></li>
+            <li><a href="Ministries.html">Ministries</a></li>
+            <li><a href="History.html">History</a></li>
+          </ul>
+        </li>
+
+        <li><a href="Sermon.html">SERMONS</a></li>
+        <li><a href="school.html">SCHOOL</a></li>
+        <li><a href="Events.html" class="active">EVENTS</a></li>
+        <li><a href="Contact.html">CONNECT WITH US</a></li>
+        <li><a href="give.html" class="give-btn">GIVE</a></li>
+
+      </ul>
+    </nav>
+
+  </div>
+
+    <!-- Mobile Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+<!-- PREMIUM HERO -->
+<section class="events-hero reveal">
+  <h1>Church Events</h1>
+  <p>Stay updated with our worship services, fellowships, and special gatherings.</p>
+  <div class="hero-divider"></div>
+</section>
+
+<!-- EVENTS CONTENT -->
+<section class="events-container">
+
+  <!-- GOOGLE CALENDAR -->
+  <div class="events-calendar-card reveal">
+    <iframe
+      src="https://calendar.google.com/calendar/embed?src=tayabasbbc%40gmail.com&ctz=Asia%2FManila"
+      frameborder="0"
+      scrolling="no">
+    </iframe>
+  </div>
+
+  <!-- UPCOMING EVENTS -->
+  <aside class="upcoming-card reveal">
+    <h2>Upcoming Events</h2>
+    <p>Join us in worship and fellowship as we grow together in faith.</p>
+
+    <ul class="event-list">
+      <li><strong>Sunday School</strong><br>Every Sunday — 8:30 AM</li>
+      <li><strong>Sunday Morning Service</strong><br>Every Sunday — 9:30 AM</li>
+      <li><strong>Sunday Afternoon Service</strong><br>Every Sunday — 2:00 PM</li>
+      <li><strong>Wednesday Prayer Meeting</strong><br>Every Wednesday — 6:00 PM</li>
+      
+    </ul>
+
+    <div class="card-divider"></div>
+
+    <p class="verse">
+      “Let us not give up meeting together… but encourage one another.”  
+      <span>— Hebrews 10:25</span>
+    </p>
+  </aside>
+
+</section>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+function revealOnScroll() {
+  const windowHeight = window.innerHeight;
+
+  reveals.forEach(el => {
+    const elementTop = el.getBoundingClientRect().top;
+
+    if (elementTop < windowHeight - 80) {
+      el.classList.add("active");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+
+
+</script>
+
+
+<!-- FOOTER -->
+  <footer class="footer">
+  <p>© 2026 Tayabas Bible Baptist Church | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

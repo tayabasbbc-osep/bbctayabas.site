@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pillars of Faith Christian Academy</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="main-header">
+  <div class="container nav">
+
+    <!-- LEFT SIDE -->
+    <div class="brand">
+      <img src="images/white.png" alt="Church Logo">
+      <div class="brand-text">
+        <h1>Bible Baptist Church of Tayabas</h1>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE MENU -->
+    <nav>
+      <ul class="menu" id="navMenu">
+
+        <li><a href="index.html">WORSHIP WITH US</a></li>
+
+        <li class="dropdown">
+          <a href="#">ABOUT ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Pastor.html">Pastor</a></li>
+            <li><a href="Ministries.html">Ministries</a></li>
+            <li><a href="History.html">History</a></li>
+          </ul>
+        </li>
+
+        <li><a href="Sermon.html">SERMONS</a></li>
+        <li><a href="school.html" class="active">SCHOOL</a></li>
+        <li><a href="Events.html" >EVENTS</a></li>
+        <li><a href="Contact.html">CONNECT WITH US</a></li>
+        <li><a href="give.html" class="give-btn">GIVE</a></li>
+
+      </ul>
+    </nav>
+
+  </div>
+
+    <!-- Mobile Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+
+<!-- HERO SLIDER -->
+<section class="school-hero">
+<div class="hero-slide active" style="background-image:url('images/pfca.jpg')"></div>
+<div class="hero-slide" style="background-image:url('images/pfca.jpg')"></div>
+
+<div class="hero-content reveal">
+<h1>Pillars of Faith Christian Academy</h1>
+<p>Christ-Centered Education • Excellence • Character • Faith</p>
+<a href="#enroll" class="hero-btn">Enroll Now</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="school-about reveal">
+<div class="container">
+<h2>About Our School</h2>
+<p>
+Pillars of Faith Christian Academy (PFCA) is an educational ministry of the Bible Baptist Church of Tayabas, 
+dedicated to providing Christ-centered education for over 20 years. 
+Throughout its history, PFCA has faithfully served the 
+community by nurturing students in both academic excellence and Christian character.
+</p>
+<p>
+The academy offers the Accelerated Christian Education (ACE) program, 
+a Bible-based curriculum provided by School of Tomorrow Philippines. 
+This program supports a structured yet individualized learning approach, 
+allowing students to progress at their own pace while developing responsibility, discipline, and a love for learning.
+</p>
+<p>
+At PFCA, we are committed to shaping well-rounded individuals 
+grounded in biblical values. Our goal is to equip students with the knowledge,
+ skills, and strong moral foundation they need to succeed and make a positive impact in the future.
+
+</p>
+</div>
+</section>
+<!-- GALLERY -->
+<section class="school-gallery">
+<h2 class="reveal">Campus Life</h2>
+
+<div class="gallery-grid">
+
+<img src="images/chapel.jpg" onclick="openGallery(this.src)" class="reveal">
+<img src="images/comp.jpg" onclick="openGallery(this.src)" class="reveal">
+<img src="images/bb.jpg" onclick="openGallery(this.src)" class="reveal">
+<img src="images/dear.jpg" onclick="openGallery(this.src)" class="reveal">
+
+</div>
+</section>
+<!-- PROGRAMS -->
+<section class="school-programs">
+<div class="container">
+
+<h2 class="reveal">Our Programs</h2>
+
+<div class="program-grid">
+
+<div class="program-card reveal">
+<i class="fa-solid fa-child"></i>
+<h3>Elementary</h3>
+<p>Strong academic foundation with biblical values and character training.</p>
+</div>
+
+</div>
+</div>
+</section>
+<!-- ENROLLMENT FORM -->
+<section class="school-section container reveal" id="enroll">
+  <h2 class="section-title">Enrollment Inquiry</h2>
+  <div class="enroll-card">
+    <form id="enrollForm">
+      <input type="text" name="studentName" placeholder="Student Name" required>
+      <input type="text" name="parentName" placeholder="Parent / Guardian" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="text" name="contact" placeholder="Contact Number" required>
+
+      <select name="grade" required>
+        <option value="">Select Grade Level</option>
+        <option>Pre Elementary</option>
+        <option>Primary Level</option>
+        <option>Intermediate Level</option>
+      </select>
+
+      <textarea name="message" placeholder="Message"></textarea>
+      <div class="submit-row">
+  <button type="submit" class="btn">Submit Inquiry</button>
+
+  <a href="https://www.facebook.com/pfcaofficialpage" target="_blank" class="contact-btn fb">
+    <i class="fa-brands fa-facebook-f"></i>
+  </a>
+
+  <a href="mailto:youremail@gmail.com" class="contact-btn email">
+    <i class="fa-solid fa-envelope"></i>
+  </a>
+</div>
+    </form>
+    <p id="formMessage"></p>
+  </div>
+</section>
+<!-- REQUIREMENTS -->
+<section class="school-requirements">
+  <div class="container reveal">
+    <h2>Admission Requirements</h2>
+
+    <ul class="requirements-list">
+      <li>Birth Certificate (PSA)</li>
+      <li>Report Card / Form 138</li>
+      <li>Certificate of Good Moral</li>
+      <li>2x2 ID Pictures (2 pcs)</li>
+    </ul>
+
+    <a href="files/enrollment-form.pdf" class="download-btn" download>
+      Download Enrollment Form (PDF)
+    </a>
+  </div>
+  
+</section>
+
+
+<!-- SCHOOL CALENDAR -->
+<section class="school-calendar">
+  <div class="container">
+    <h2 class="reveal">School Calendar & Events</h2>
+
+    <div class="calendar-card reveal">
+      <iframe 
+        src="https://calendar.google.com/calendar/embed?src=en.philippines%23holiday%40group.v.calendar.google.com&ctz=Asia%2FManila" 
+        frameborder="0" 
+        scrolling="no">
+      </iframe>
+    </div>
+  </div>
+</section>
+<!-- FACULTY -->
+<section class="school-faculty">
+  <div class="container">
+    <h2 class="reveal">School Faculty</h2>
+
+    <div class="faculty-gallery">
+
+      <!-- Administrator -->
+      <div class="faculty-card reveal"
+     data-name="Dante A. Narzabal"
+     data-role="School Administrator"
+     data-bio="Pastor Dante Narzabal serves as the School Administrator of Pillars of Faith Christian Academy. He leads the institution with a strong vision of Christ-centered education, guiding both staff and students toward academic excellence and spiritual growth."
+     data-img="images/ptrs.jpg">
+
+  <img src="images/ptrs.jpg">
+  <h3>Dante A. Narzabal</h3>
+  <p>School Administrator</p>
+</div>
+
+      <!-- Principal -->
+      <div class="faculty-card reveal"
+     data-name="Angelina B. Bagabaldo"
+     data-role="School Principal"
+     data-bio=""
+     data-img="images/principal.jpg">
+
+        <img src="images/principal.jpg" onclick="openGallery(this.src)">
+        <h3>Angelina B. Bagabaldo</h3>
+        <p>School Principal</p>
+      </div>
+
+      <!-- Head Teacher -->
+     <div class="faculty-card reveal"
+     data-name="Anna Liza U. Ladines"
+     data-role="Pre-school Head / ABCs of A.C.E. Supervisor"
+     data-bio=""
+     data-img="images/ana.jpg">
+
+        <img src="images/ana.jpg" onclick="openGallery(this.src)">
+        <h3>Anna Liza U. Ladines</h3>
+        <p>Pre-school Head / ABCs of A.C.E. Supervisor</p>
+      </div>
+
+      <!-- Monitor -->
+      <div class="faculty-card reveal"
+     data-name="Catalina C. Razalan"
+     data-role="Primary Elementary Head / Level 3 Supervisor"
+     data-bio=""
+     data-img="images/cata.jpg">
+
+        <img src="images/cata.jpg" onclick="openGallery(this.src)">
+        <h3>Catalina C. Razalan</h3>
+        <p>Primary Elementary Head / Level 3 Supervisor</p>
+      </div>
+
+      <!-- Teachers -->
+      <div class="faculty-card reveal"
+     data-name="Quintin E. Fronda Jr."
+     data-role="Intermediate Elementary Head / Level 5& 6 Supervisor"
+     data-bio=""
+     data-img="images/q.jpg">
+
+        <img src="images/q.jpg" onclick="openGallery(this.src)">
+        <h3>Quintin E. Fronda Jr.</h3>
+        <p>Intermediate Elementary Head / Level 5& 6 Supervisor</p>
+      </div>
+
+      <div class="faculty-card reveal"
+     data-name="Jessa N. Eleazar"
+     data-role="Nursery / RR / Supervisor"
+     data-bio=""
+     data-img="images/jessa.jpg">
+
+        <img src="images/jessa.jpg" onclick="openGallery(this.src)">
+        <h3>Jessa N. Eleazar</h3>
+        <p>Nursery / RR </p>
+        <p1>Supervisor</p1>
+      </div>
+
+      <div class="faculty-card reveal"
+     data-name="Jeanelle L. Narzabal"
+     data-role="Nursery / RR Monitor"
+     data-bio=""
+     data-img="images/jean.png">
+
+        <img src="images/jean.png" onclick="openGallery(this.src)">
+        <h3>Jeanelle L. Narzabal</h3>
+        <p>Nursery / RR </p>
+        <p1>Monitor</p1>
+      </div>
+
+       <div class="faculty-card reveal"
+     data-name="Jomar C. Pagdonsulan"
+     data-role="Level 2 Supervisor"
+     data-bio="MASTER GORD = MATCHES '99999' / WINRATE '32%' BRGY BAGUIO ILAYA LAHAT KAMUKHA NIYA"
+     data-img="images/jom.jpg">
+
+        <img src="images/jom.jpg" onclick="openGallery(this.src)">
+        <h3>Jomar C. Pagdonsulan</h3>
+        <p>Level 2</p>
+        <p1>Supervisor</p1>
+      </div>
+
+       <div class="faculty-card reveal"
+     data-name="Arianne G. Baustista"
+     data-role="Level 2 Monitor"
+     data-bio=""
+     data-img="images/ar.jpg">
+
+        <img src="images/ar.jpg" onclick="openGallery(this.src)">
+        <h3>Arianne G. Baustista</h3>
+        <p>Level 2 </p>
+        <p1>Monitor</p1>
+      </div>
+
+       <div class="faculty-card reveal"
+     data-name="Anne Margarrette E. Subagan"
+     data-role="Level 3 Monitor"
+     data-bio=""
+     data-img="images/ann.jpg">
+
+        <img src="images/ann.jpg" onclick="openGallery(this.src)">
+        <h3>Anne Margarrette E. Subagan</h3>
+        <p>Level 3</p>
+        <p1>Monitor</p1>
+      </div>
+
+      <div class="faculty-card reveal"
+     data-name="Paola Lea S. De Arao"
+     data-role="Level 4 Supervisor"
+     data-bio=""
+     data-img="images/paola.jpg">
+
+        <img src="images/paola.jpg" onclick="openGallery(this.src)">
+        <h3>Paola Lea S. De Arao</h3>
+        <p>Level 4 </p>
+        <p1>Supervisor</p1>
+      </div>
+
+       <div class="faculty-card reveal"
+     data-name="Eunice O. Verzo"
+     data-role="Level 5 & 6 Monitor"
+     data-bio=""
+     data-img="images/eun.jpg">
+
+        <img src="images/eun.jpg" onclick="openGallery(this.src)">
+        <h3>Eunice O. Verzo</h3>
+        <p>Level 5 & 6</p>
+        <p1>Monitor</p1>
+      </div>
+
+      <div class="faculty-card reveal"
+     data-name="Nela C. Engalla"
+     data-role="School Treasurer"
+     data-bio=""
+     data-img="images/nela.jpg">
+
+        <img src="images/nela.jpg" onclick="openGallery(this.src)">
+        <h3>Nela C. Engalla</h3>
+        <p1>School Treasurer</p1>
+      </div>
+
+       <div class="faculty-card reveal"
+     data-name="Leah Grace D. Perez"
+     data-role="School Secretary / Registrar"
+     data-bio=""
+     data-img="images/lea.jpg">
+
+        <img src="images/lea.jpg" onclick="openGallery(this.src)">
+        <h3>Leah Grace D. Perez</h3>
+        <p1>School Secretary / Registrar</p1>
+      </div>
+
+      <div class="faculty-card reveal"
+     data-name="Joan A. Alvarez"
+     data-role="PACE Custodian"
+     data-bio=""
+     data-img="images/joan.jpg">
+
+        <img src="images/joan.jpg" onclick="openGallery(this.src)">
+        <h3>Joan A. Alvarez</h3>
+        <p1>PACE Custodian</p1>
+      </div>
+
+       <div class="faculty-card reveal"
+     data-name="John Huge Villafranca"
+     data-role="Security"
+     data-bio=""
+     data-img="images/huge.JPG">
+     
+        <img src="images/huge.JPG" onclick="openGallery(this.src)">
+        <h3>John Huge Villafranca</h3>
+        <p1>Security</p1>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- PORTAL BUTTON -->
+<a href="#" class="student-portal">
+  <i class="fa-solid fa-user-graduate"></i> Student Portal
+</a>
+
+<!-- FLOATING ENROLL -->
+<button class="floating-enroll"
+onclick="document.getElementById('enroll').scrollIntoView({behavior:'smooth'})">
+  Enroll Now
+</button>
+
+
+<!-- FACULTY MODAL -->
+<div id="facultyModal" class="faculty-modal">
+  <div class="faculty-modal-content">
+
+    <span class="faculty-close">&times;</span>
+
+    <img id="modalImg">
+
+    <h2 id="modalName"></h2>
+    <h4 id="modalRole"></h4>
+
+    <p id="modalBio"></p>
+
+  </div>
+</div>
+
+<!-- FULLSCREEN GALLERY -->
+<div id="galleryModal" class="gallery-modal" onclick="closeGallery()">
+<img id="galleryImg" onclick="event.stopPropagation()">
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+<p>© 2026 Tayabas Bible Baptist Church | All Rights Reserved</p>
+</footer>
+
+<script>
+
+/* HERO AUTO SLIDER */
+let slides = document.querySelectorAll(".hero-slide");
+let index = 0;
+setInterval(() => {
+slides[index].classList.remove("active");
+index = (index + 1) % slides.length;
+slides[index].classList.add("active");
+}, 4000);
+
+/* SCROLL REVEAL */
+const reveals = document.querySelectorAll(".reveal");
+window.addEventListener("scroll", () => {
+reveals.forEach(el => {
+const top = el.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+el.classList.add("active");
+}
+});
+});
+
+/* GALLERY */
+function openGallery(src){
+document.getElementById("galleryModal").style.display="flex";
+document.getElementById("galleryImg").src=src;
+}
+function closeGallery(){
+document.getElementById("galleryModal").style.display="none";
+}
+
+
+// Email submission via Formspree (or replace with your email endpoint)
+  document.getElementById("enrollForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const form = e.target;
+    fetch("https://formspree.io/f/YOUR_FORM_ID", {
+      method: "POST",
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    })
+    .then(response => {
+      if(response.ok){
+        document.getElementById("formMessage").textContent = "Thank you! Your inquiry has been sent.";
+        form.reset();
+      } else {
+        document.getElementById("formMessage").textContent = "Oops! Something went wrong.";
+      }
+    })
+    .catch(() => {
+      document.getElementById("formMessage").textContent = "Oops! Something went wrong.";
+    });
+  });
+  
+
+/* ===== FACULTY MODAL ===== */
+
+const facultyCards = document.querySelectorAll(".faculty-card");
+const modal = document.getElementById("facultyModal");
+
+const modalImg = document.getElementById("modalImg");
+const modalName = document.getElementById("modalName");
+const modalRole = document.getElementById("modalRole");
+const modalBio = document.getElementById("modalBio");
+const closeBtn = document.querySelector(".faculty-close");
+
+facultyCards.forEach(card => {
+  card.addEventListener("click", () => {
+
+    modalImg.src = card.dataset.img;
+    modalName.textContent = card.dataset.name;
+    modalRole.textContent = card.dataset.role;
+    modalBio.textContent = card.dataset.bio;
+
+    modal.style.display = "flex";
+  });
+});
+
+closeBtn.onclick = () => modal.style.display = "none";
+
+window.onclick = (e) => {
+  if(e.target === modal){
+    modal.style.display = "none";
+  }
+};
+
+  
+</script>
+
+</body>
+</html>

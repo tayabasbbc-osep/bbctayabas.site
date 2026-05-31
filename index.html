@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tayabas Bible Baptist Church</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  
+<!-- HEADER -->
+<header class="main-header">
+  <div class="container nav">
+
+    <!-- LEFT SIDE -->
+    <div class="brand">
+      <img src="images/white.png" alt="Church Logo">
+      <div class="brand-text">
+        <h1>Bible Baptist Church of Tayabas</h1>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE MENU -->
+    <nav>
+      <ul class="menu" id="navMenu">
+
+        <li><a href="index.html" class="active">WORSHIP WITH US</a></li>
+
+        <li class="dropdown">
+          <a href="#">ABOUT ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="Pastor.html">Pastor</a></li>
+            <li><a href="Ministries.html">Ministries</a></li>
+            <li><a href="History.html">History</a></li>
+          </ul>
+        </li>
+
+        <li><a href="Sermon.html">SERMONS</a></li>
+        <li><a href="school.html">SCHOOL</a></li>
+        <li><a href="Events.html">EVENTS</a></li>
+        <li><a href="Contact.html">CONNECT WITH US</a></li>
+        <li><a href="give.html" class="give-btn">GIVE</a></li>
+        
+
+      </ul>
+    </nav>
+
+  </div>
+
+    <!-- Mobile Hamburger -->
+    <div class="hamburger" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </div>
+</header>
+
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content1">
+      
+    <img src="images/white.png" alt="Logo" class="logo">
+  <h2>Welcome to Tayabas Bible Baptist Church</h2>
+  <p>Growing in faith. Serving in love. Living the Gospel.</p>
+
+  <a href="Sermon.html" class="btn">Join Us This Sunday</a>
+
+  <!-- Social Icons under button -->
+  <div class="social-icons">
+    <a href="https://www.facebook.com/bbctayabas" target="_blank" aria-label="Facebook">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://www.youtube.com/@biblebaptistchurchoftayabas" target="_blank" aria-label="YouTube">
+      <i class="fab fa-youtube"></i>
+    </a>
+     <a href="index.html" target="_blank" aria-label="Google">
+      <i class="fab fa-chrome"></i>
+    </a>
+  </div>
+</div>
+
+  </section>
+
+
+  <!-- SERVICES -->
+  <section class="services">
+    <div class="container">
+      <h2></h2>
+      <div class="service-box">
+        <div>
+          <img src="images/SS.png">
+        </div>
+        <div>
+          <img src="images/SM.png">
+        </div>
+        <div>
+          <img src="images/SA.png">
+        </div>
+        <div>
+          <img src="images/WP.png"> 
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 Tayabas Bible Baptist Church | All Rights Reserved</p>
+</footer>
+
+<script>
+  const header = document.querySelector(".main-header");
+  let lastScrollY = window.scrollY;
+
+  window.addEventListener("scroll", () => {
+    const currentScroll = window.scrollY;
+
+    // Shadow effect
+    if (currentScroll > 10) {
+      header.classList.add("scrolled");
+    } else {
+      header.classList.remove("scrolled");
+    }
+
+    // Hide / Show logic
+    if (currentScroll > lastScrollY && currentScroll > 100) {
+      header.classList.add("hide");
+    } else {
+      header.classList.remove("hide");
+    }
+
+    lastScrollY = currentScroll;
+  });
+  function toggleMenu() {
+  document.getElementById("navMenu").classList.toggle("active");
+}
+
+</script>
+</body>
+</html>
